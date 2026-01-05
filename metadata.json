@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana Pro Image Generator",
+  "description": "Generate stunning images using the Gemini-3-Pro-Image-Preview model, with options for 1K, 2K, and 4K resolutions.",
+  "requestFramePermissions": []
+}
